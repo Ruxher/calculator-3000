@@ -1,0 +1,15 @@
+.screen input {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid white;
+    padding: 0 5%;
+}
+
+.screen {
+    height: 20%;
+}
+
+.screen input:focus {
+    outline: none;
+}
